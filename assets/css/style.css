@@ -228,6 +228,22 @@ section.block + section.block { border-top: 1px solid var(--line); }
 .partner-item img { height: 44px; width: 100%; object-fit: contain; }
 .partner-item span { font-size: 12.5px; color: var(--ink-soft); text-align: center; line-height: 1.45; }
 
+/* ---------- Posters ---------- */
+.poster-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.poster-card {
+  margin: 0; background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+}
+.poster-card a.poster-img { display: block; overflow: hidden; }
+.poster-card a.poster-img:hover { text-decoration: none; }
+.poster-card img { width: 100%; display: block; transition: transform 0.25s ease; }
+.poster-card a.poster-img:hover img { transform: scale(1.02); }
+.poster-card .poster-cap { padding: 14px 18px 16px; }
+.poster-card .poster-cap h3 { font-size: 16.5px; color: var(--blue-900); margin-bottom: 4px; }
+.poster-card .poster-cap .en { display: block; font-size: 13px; color: var(--ink-soft); font-weight: 500; }
+.poster-card .poster-cap .hint { display: block; margin-top: 8px; font-size: 12.5px; color: var(--ink-soft); }
+@media (max-width: 760px) { .poster-grid { grid-template-columns: 1fr; } }
+
 /* ---------- CTA ---------- */
 .cta {
   background: linear-gradient(120deg, var(--blue-700), var(--blue-600));
